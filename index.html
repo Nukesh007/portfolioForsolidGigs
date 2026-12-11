@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>personal Portfolio Website</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://kit.fontawesome.com/5d7a2b19ad.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <div id="header">
+    <div class="container">
+      <nav>
+        <img src="./img/Logo.png" class="Logo">
+        <ul id="sidemenu">
+          <li><a href="#header">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+        </ul>
+        <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+      </nav>
+      <div class="header-text">
+        <p>Software Developer</p>
+        <h1>Hi, I'm <span>Nukesh</span><br> From India</h1>
+      </div>
+    </div>
+  </div>
+
+<!---------- about ------------>
+
+  <div id="about">
+    <div class="container">
+      <div class="row">
+        <div class="about-col-1">
+          <img src="./img/myPortfolioPic2.png" alt="">
+        </div>
+        <div class="about-col-2">
+          <h1 class="sub-title">About Me</h1>
+          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id eius nihil corporis laudantium illum dolorum quaerat reprehenderit. Enim veniam voluptate, a odit ullam quod, magnam quia praesentium sit fuga dolores?</p>
+          <div class="tab-titles">
+            <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+            <p class="tab-links" onclick="opentab('projects')">Projects</p>
+            <p class="tab-links" onclick="opentab('education')">Education</p>
+          </div>
+          <div class="tab-contents active-tab" id="skills">
+            <ul>
+              <li><span>C++</span><br>Building Applications</li>
+              <li><span>JAVA</span><br>Building Applications</li>
+              <li><span>UI/UX</span><br>Building Applications</li>
+            </ul>
+          </div>
+
+ <div class="tab-contents" id="projects">
+  <ul>
+    <li>
+      <span>AgriSense AI</span><br>
+      Developed an AI-powered crop disease detection and farmer assistance platform.
+      <br><b>Skills:</b> Java, Spring Boot, React, TypeScript, MySQL, AI Integration.
+    </li>
+
+    <li>
+      <span>Personal Portfolio Website</span><br>
+      Designed and developed a responsive portfolio to showcase my skills and projects.
+      <br><b>Skills:</b> HTML, CSS, JavaScript, React, Responsive Web Design.
+    </li>
+  </ul>
+</div>
+
+
+<div class="tab-contents" id="education">
+  <ul>
+    <li>
+      <span>B.Tech – Computer Science and Engineering</span><br>
+      Pragati Engineering College, Surampalem<br>
+      CGPA: 8.02 / 10
+    </li>
+
+    <li>
+      <span>Intermediate – MPC</span><br>
+      Pragati Junior College, Prathipadu<br>
+      Marks: 900 / 1000
+    </li>
+
+    <li>
+      <span>SSC – 10th Standard</span><br>
+      Government High School, Kirlampudi<br>
+      Marks: 512 / 600
+    </li>
+  </ul>
+</div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!---------------------services---------------------->
+
+  <div id="services">
+    <div class="container">
+      <h1 class="sub-title">My Services</h1>
+      <div class="services-list">
+        <div>
+          <i class="fa-solid fa-code"></i>
+          <h2>Web Design</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto nobis inventore expedita laudantium saepe nostrum eaque perferendis molestias ratione quasi! Iure totam eum dolorem ipsum? Corrupti fugiat ea facere totam!</p>
+          <a href="#">Learn more</a>
+        </div>
+        <div>
+          
+<i class="fa-solid fa-crop-simple"></i>
+          <h2>UI/UX Design</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto nobis inventore expedita laudantium saepe nostrum eaque perferendis molestias ratione quasi! Iure totam eum dolorem ipsum? Corrupti fugiat ea facere totam!</p>
+          <a href="#">Learn more</a>
+        </div>
+
+        <div>
+          <i class="fa-solid fa-a"></i>     
+          <h2>App Design</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto nobis inventore expedita laudantium saepe nostrum eaque perferendis molestias ratione quasi! Iure totam eum dolorem ipsum? Corrupti fugiat ea facere totam!</p>
+          <a href="#">Learn more</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-------------------- portfolio---------------------->
+
+  <div id="portfolio">
+
+    <div class="container">
+      <h1 class="sub-title">My Work</h1>
+      <div class="work-list">
+        <div class="work">
+          <img src="./img/work-1.png" alt="">
+          <div class="layer">
+            <h3>Social Media App</h3>
+            <p>The app connects you to the talented people around the world.
+              Download it from play store.
+            </p>
+            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="work">
+          <img src="./img/work-2.png" alt="">
+          <div class="layer">
+            <h3>Music App</h3>
+            <p>The app connects you to the talented people around the world.
+              Download it from play store.
+            </p>
+            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="work">
+          <img src="./img/work-3.png" alt="">
+          <div class="layer">
+            <h3>Online Shopping App</h3>
+            <p>The app connects you to the talented people around the world.
+              Download it from play store.
+            </p>
+            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+      </div>
+      <a href="#" class="btn">See more</a>
+    </div>
+  </div>
+
+  <!----------------------contact------------------------>
+
+  <div id="contact">
+    <div class="container">
+      <div class="row">
+        <div class="contact-left">
+          <h1 class="sub-title">Contact me</h1>
+          <p><i class="fa-solid fa-paper-plane"></i>lovanukeshpenaganti@gmail.com</p>
+          <p><i class="fa-solid fa-phone"></i>+91 9032690733</p>
+          <div class="social-icons">
+            <a href="https://www.linkedin.com/in/lova-nukesh-penaganti-6a771b294/"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
+          <a href="./img/CV.pdf" download class="btn btn2">Download CV</a>
+        </div>
+
+<div class="contact-right">
+
+  <form id="contact-form">
+
+    <input
+      type="text"
+      name="name"
+      placeholder="Your Name"
+      required
+    >
+
+    <input
+      type="email"
+      name="email"
+      placeholder="Your Email"
+      required
+    >
+
+    <textarea
+      name="message"
+      rows="6"
+      placeholder="Your Message"
+      required
+    ></textarea>
+
+    <button type="submit" class="btn btn2" id="submit-btn">
+      Submit
+    </button>
+
+    <p id="form-status"></p>
+
+  </form>
+
+</div>
+
+        <!-- <div class="contact-right">
+          <form id="contact-form">
+            <input type="text" name="Name" placeholder="Your Name" required>
+            <input type="email" name="Email" placeholder="Your Email" required>
+            <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+            <button type="submit" class="btn btn2">Submit</button>
+          </form>
+        </div> -->
+
+      </div>
+    </div>
+  <div class="copyright">
+    <p>
+      © 2026 <span>NUKESH</span>. All Rights Reserved.
+    </p>
+    <p>Designed & Developed with ❤️ by Nukesh</p>
+</div>
+  </div>
+
+
+
+
+
+
+<script>
+
+  // var tablinks = document.getElementsByClassName("tab-links");
+  // var tabcontents = document.getElementsByClassName("tab-contents");
+  // function opentab(tabname){
+  //   for(tablinks of tablinks){
+  //     tablink.classList.remove("active-link");
+  //   }
+  //      for(tabcontent of tabcontents){
+  //     tabcontent.classList.remove("active-tab");
+  //   }
+  // }
+  
+var tablinks = document.getElementsByClassName("tab-links");
+var tabcontents = document.getElementsByClassName("tab-contents");
+
+function opentab(tabname) {
+    for (let tablink of tablinks) {
+        tablink.classList.remove("active-link");
+    }
+
+    for (let tabcontent of tabcontents) {
+        tabcontent.classList.remove("active-tab");
+    }
+
+    event.currentTarget.classList.add("active-link");
+    document.getElementById(tabname).classList.add("active-tab");
+}
+
+
+// // Mobile Navbar
+
+// var sidemenu = document.getElementById("sidemenu");
+
+// function openmenu() {
+//     sidemenu.style.right = "0";
+// }
+
+// function closemenu() {
+//     sidemenu.style.right = "-200px";
+// }
+
+
+
+</script>
+
+<script>
+
+  var sidemenu = document.getElementById("sidemenu");
+
+  function openmenu(){
+
+    sidemenu.style.right = "0";
+
+  }
+  function closemenu(){
+
+    sidemenu.style.right = "-200px"
+  }
+
+
+
+</script>
+
+
+
+
+<script>
+
+
+const scriptURL = "https://script.google.com/macros/s/AKfycbyjcMbNR6HWAuDGamx94lMPgS-4DR_Xz_NSJq784Ch2tK6yDCJS19AJnEHFMwAwNb0w/exec";
+
+const contactForm = document.getElementById("contact-form");
+const submitBtn = document.getElementById("submit-btn");
+const formStatus = document.getElementById("form-status");
+
+contactForm.addEventListener("submit", function(e) {
+
+  e.preventDefault();
+
+  submitBtn.disabled = true;
+  submitBtn.innerText = "Sending...";
+
+  const formData = new FormData(contactForm);
+
+  const data = new URLSearchParams();
+
+  data.append("name", formData.get("name"));
+  data.append("email", formData.get("email"));
+  data.append("message", formData.get("message"));
+
+  fetch(scriptURL, {
+    method: "POST",
+    mode: "no-cors",
+    body: data
+  })
+
+  .then(() => {
+
+    formStatus.innerText =
+      "Thank you! Your message has been submitted.";
+
+    formStatus.style.color = "#00ff88";
+
+    contactForm.reset();
+
+  })
+
+  .catch((error) => {
+
+    formStatus.innerText =
+      "Something went wrong. Please try again.";
+
+    formStatus.style.color = "red";
+
+    console.error("Error:", error);
+
+  })
+
+  .finally(() => {
+
+    submitBtn.disabled = false;
+    submitBtn.innerText = "Submit";
+
+  });
+
+});
+
+</script>
+
+
+</body>
+</html>
